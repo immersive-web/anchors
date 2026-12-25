@@ -277,6 +277,7 @@ The {{XRSession/deletePersistentAnchor()}} method, when invoked on an {{XRSessio
     1. Let |anchor| be the value of mapping from |uuid| on |session|'s [=XRSession/map of persistent anchors=].
     1. Remove the mapping from |session|'s [=XRSession/map of persistent anchors=].
     1. Invoke {{XRAnchor/delete()}} on |anchor|.
+    1. [=/Resolve=] |promise|.
     1. Return |promise|.
 </div>
 
