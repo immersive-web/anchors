@@ -344,7 +344,7 @@ The {{XRAnchor/delete()}} method, when invoked on an {{XRAnchor}} |anchor|, MUST
     1. If |anchor|'s [=XRAnchor/deleted=] is <code>true</code>, abort these steps.
     1. Set |anchor|'s {{XRAnchor/anchorSpace}} to <code>null</code>.
     1. Set |anchor|'s [=XRAnchor/deleted=] to <code>true</code>.
-    1. Let |session| be an |anchor|'s [=XRFrame/session=].
+    1. Let |session| be an |anchor|'s [=XRAnchor/session=].
     1. Let |device| be a |session|'s [=XRSession/XR device=].
     1. Let |native origin| be an |anchor|'s [=XRAnchor/native origin=].
     1. Inform the |device|'s tracking system that the |native origin| is no longer to be tracked.
