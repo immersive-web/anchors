@@ -273,9 +273,9 @@ The {{XRSession/restorePersistentAnchor(uuid)}} method, when invoked on an {{XRS
 <div class="algorithm unstable" data-algorithm="delete-peristence-from-anchor">
 The {{XRSession/deletePersistentAnchor()}} method, when invoked on an {{XRSession}} |session| with |uuid|, MUST run the following steps:
     1. Let |promise| be [=a new Promise=] in the [=relevant realm=] of this {{XRSystem}}.
-    1. If |session|'s [=XRSession/map of persistent anchors=] does not contain a mapping to |anchor|, [=/reject=] |promise| with {{InvalidStateError}}, return |promise|, and abort these steps.
+    1. If |session|'s [=XRSession/map of persistent anchors=] does not contain a mapping from |uuid| to an {{XRAnchor}}, [=/reject=] |promise| with {{InvalidStateError}}, return |promise|, and abort these steps.
     1. Let |anchor| be the value of mapping from |uuid| on |session|'s [=XRSession/map of persistent anchors=].
-    1. Remove the mapping from |session|'s [=XRSession/map of persistent anchors=].
+    1. Remove the mapping for |uuid| from |session|'s [=XRSession/map of persistent anchors=].
     1. Invoke {{XRAnchor/delete()}} on |anchor|.
     1. Return |promise|.
 </div>
